@@ -1,3 +1,8 @@
 # SolidCraft backup and lock files
 *.sc.bak
 .~*.sc.lock
+
+# Local files
+mise.local.toml
+.DS_Store
+.claude/

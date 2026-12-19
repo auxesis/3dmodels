@@ -1,0 +1,3 @@
+[bootstrap.packages]
+"brew-cask:solidcraft" = "latest"
+"snap:solidcraft" = "latest"
